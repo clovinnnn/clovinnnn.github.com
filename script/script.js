@@ -1,4 +1,3 @@
-
 const boton = document.getElementById("modoInclusivo");
 
 boton.addEventListener("click", function() {
