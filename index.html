@@ -31,6 +31,7 @@
 			Descubrí la sopa paraguaya, uno de los platos
 			más tradicionales y deliciosos de Paraguay.
 		</p>
+		<br>
 		<a href="#historia" class="boton">Conocer más</a>
 	</div>
 </section>
@@ -233,11 +234,32 @@
     <!-- CENTRO: REDES SOCIALES -->
     <div class="footer-redes">
         <h3>Seguinos en nuestras redes</h3>
+<div class="footer-redes">
 
-        <a href="https://wa.me/" target="_blank">◉</a>
-        <a href="https://facebook.com/" target="_blank">f</a>
-        <a href="https://instagram.com/" target="_blank">◎</a>
-       
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/TUNUMERO" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.5l.4-.4.3-.4c.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.1.9 2.2c.1.2 1.6 2.5 3.9 3.4 2.3.9 2.3.6 2.7.6.4-.1 1.4-.6 1.6-1.1.2-.5.2-.9.1-1-.1-.1-.3-.2-.5-.3Z"/>
+        </svg>
+    </a>
+
+    <!-- FACEBOOK -->
+    <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+        <svg viewBox="0 0 24 24">
+            <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V10H7.5v3h2.8v8h3.2Z"/>
+        </svg>
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+        <svg viewBox="0 0 24 24">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/>
+        </svg>
+    </a>
+
+</div>
+
+</div>
     </div>
 
     <!-- DERECHA: CREADOR -->
@@ -253,6 +275,23 @@
         </button>
     </div>
 
+</footer>
+
+<!-- VENTANA EMERGENTE -->
+<div id="fondoModal" class="fondo-modal"
+     onclick="cerrarVentana(event)">
+
+    <div class="modal" onclick="event.stopPropagation()">
+
+        <h3 id="tituloVentana"></h3>
+        <p id="textoVentana"></p>
+
+        <button class="btn-aceptar" onclick="cerrarVentana()">
+            Aceptar
+        </button>
+
+    </div>
+</div>
 
 </footer>
 
