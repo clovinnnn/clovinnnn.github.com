@@ -553,23 +553,18 @@ body.inclusivo a {
     }
 
 }
-/* Tamaño de las imágenes de comidas */
-.comida-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 12px;
-    display: block;
-}
-
-/* Contenedor de las tarjetas */
-.comidas-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-/* Evitar que las imágenes se desborden */
 img {
-    max-width: 100%;
+    width: 250px !important;
+    height: 180px !important;
+    object-fit: cover !important;
+    display: block;
+    margin: 10px auto;
+    border-radius: 12px;
+}
+
+.comidas-container img,
+.comida-card img {
+    width: 100% !important;
+    max-width: 250px !important;
+    height: 180px !important;
 }
